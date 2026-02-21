@@ -32,19 +32,19 @@
 <local:MyCard Title="工具" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
     <StackPanel Margin="25,40,23,15">
         <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
-            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"  ColorType="Highlight"
+            <local:MyButton Margin="0,1,10,1" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"  ColorType="Highlight"
                 Text="刷新" EventType="刷新页面" />
-            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
+            <local:MyButton Margin="0,1,10,1" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
                 Text="我的世界wiki" EventType="打开网页" EventData="https://zh.minecraft.wiki/" />
-            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
+            <local:MyButton Margin="0,1,10,1" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
                 Text="mcmod" EventType="打开网页" EventData="https://www.mcmod.cn/" />
         </StackPanel>
         <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
-            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
+            <local:MyButton Margin="0,1,10,1" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
                 Text="Littleskin" EventType="打开网页" EventData="https://littleskin.cn/?lang=zh_CN" />   
-            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
+            <local:MyButton Margin="0,1,10,1" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
                 Text="服务器官网" EventType="弹出窗口" EventData="新官网还没好|咕咕咕。。。" />  
-            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
+            <local:MyButton Margin="0,1,10,1" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
                 Text="直播间" EventType="打开网页" EventData="http://live.bilibili.com/31531145" />
         </StackPanel>
     </StackPanel>
