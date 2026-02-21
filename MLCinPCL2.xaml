@@ -1,6 +1,6 @@
 <local:MyCard Title="欢迎使用MLCinPCL2(*^▽^*)" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
     <StackPanel Margin="25,40,23,15">
-        <local:MyImage HorizontalAlignment="Center" Height="60" Source="https://gitee.com/mr-bl/mlcin-pcl2/raw/main/icon.png" EnableCache="False"/>
+        <local:MyImage HorizontalAlignment="Center" Height="100" Source="https://gitee.com/mr-bl/mlcin-pcl2/raw/main/icon.png" EnableCache="False"/>
         <TextBlock TextWrapping="Wrap" Margin="20,1,20,5" Foreground="#61c6ef" FontSize="20" HorizontalAlignment="Center" FontWeight="Bold"
                     Text="MyLitltleCraft" />
         <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
