@@ -1,7 +1,14 @@
 <local:MyCard Title="欢迎使用MLCinPCL2😘" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
     <StackPanel Margin="25,40,23,15">
-        <local:MyImage HorizontalAlignment="Center" Source="https://www.baidu.com/img/flexible/logo/pc/result.png" />
+        <local:MyImage HorizontalAlignment="Center" Source="https://gitee.com/mr-bl/mlcin-pcl2/raw/main/icon.png" EnableCache="True"/>
         <TextBlock TextWrapping="Wrap" Margin="20,5,20,0" Foreground="#deff25" FontSize="15"
                     Text="MyLitltleCraft" />
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"  ColorType="Highlight"
+                        Text="打开oopz" EventType="打开网页" EventData="https://oopz.cn/i/lA2eHI" />
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
+                        Text="网页地图" EventType="打开网页" EventData="http://43.248.188.28:19423/#world:0:0:0:1500:0:0:0:0:perspective" />
+            
+        </StackPanel>
     </StackPanel>
 </local:MyCard>
