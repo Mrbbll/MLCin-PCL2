@@ -15,13 +15,13 @@
 <local:MyCard Title="服务器列表" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
     <StackPanel Margin="25,40,23,15">
         <local:MyListItem Margin="-5,2,-5,8"
-            Logo="pack://application:,,,/images/Blocks/Grass.png" Title="生存服" Info="点击复制生存服地址"
+            Logo="pack://application:,,,/images/Blocks/Grass.png" Title="生存服" Info="(进入需正版/littleskin)点击复制生存服地址"
             EventType="复制文本" EventData="43.248.188.28:41894"/>
         <local:MyListItem Margin="-5,2,-5,8"
-            Logo="pack://application:,,,/images/Blocks/Anvil.png" Title="冒险服" Info="点击复制冒险服地址"
+            Logo="pack://application:,,,/images/Blocks/Anvil.png" Title="冒险服" Info="(进入需正版/littleskin)点击复制冒险服地址"
             EventType="复制文本" EventData="103.205.254.30:57904" />
         <local:MyListItem Margin="-5,2,-5,8"
-            Logo="pack://application:,,,/images/Blocks/RedstoneLampOn.png" Title="科技服" Info="点击复制科技服地址"
+            Logo="pack://application:,,,/images/Blocks/RedstoneLampOn.png" Title="科技服" Info="(进入需正版/littleskin)点击复制科技服地址"
             EventType="复制文本" EventData="103.205.254.30:32364" />
         <local:MyListItem Margin="-5,2,-5,8"
             Logo="pack://application:,,,/images/Blocks/Egg.png" Title="活动服" Info="点击复制活动服地址"
@@ -32,11 +32,11 @@
 <local:MyCard Title="工具" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
     <StackPanel Margin="25,40,23,15">
         <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
-            <local:MyButton Margin="0,1,10,1" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"  ColorType="Highlight"
+            <local:MyButton Margin="0,0,10,2" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"  ColorType="Highlight"
                 Text="刷新" EventType="刷新页面" />
-            <local:MyButton Margin="0,1,10,1" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
+            <local:MyButton Margin="0,0,10,2" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
                 Text="我的世界wiki" EventType="打开网页" EventData="https://zh.minecraft.wiki/" />
-            <local:MyButton Margin="0,1,10,1" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
+            <local:MyButton Margin="0,0,10,2" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
                 Text="mcmod" EventType="打开网页" EventData="https://www.mcmod.cn/" />
         </StackPanel>
         <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
