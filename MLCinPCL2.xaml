@@ -29,7 +29,7 @@
     </StackPanel>
 </local:MyCard>
 
-<local:MyCard Title="工具" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
+<local:MyCard Title="工具" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
     <StackPanel Margin="25,40,23,15">
         <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
             <local:MyButton Margin="0,0,10,2" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"  ColorType="Highlight"
